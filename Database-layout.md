@@ -1,2 +1,1 @@
-Welcome to the carmazon wiki!
-![download (1)](https://github.com/Rezident16/carmazon/assets/137537436/781fb1d3-544e-4765-b537-ead37d19ce80)
+![image](https://github.com/Rezident16/carmazon/assets/137537436/dd219737-de59-4766-9c79-5018362dcabb)
