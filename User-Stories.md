@@ -86,16 +86,37 @@
     - If there is any invalid data, the form should not be cleared and errors should clearly be displayed above the fields that have errors.
     - Upon a successful item update, the modal should be closed, and/or the user should be redirected back to the item page
 
+### Viewing Shopping Cart
+
+- As a logged in or logged out user I want to be able to add items into my shopping cart. The shopping cart button should appear on any page
+- When I click on the shopping cart icon:
+  - A cart side bar modal should appear on the screen
+  - If have have yet to add items into the shopping cart, I should see an empty shopping cart. There should be some text encouraging me to add items into my cart
+- If I have added items into my cart, I would like to see the item, the price of the item, the quantity of the item and finally a button on the bottom of the pop-up window with the subtotal for my cart and text saying “Continue to Checkout”.
+
+### Adding Items to Shopping Cart
+
+- As a logged in or logged out user, I should be able add an item into my shopping cart by clicking on the item I would like and hitting a button labeled “Add to Cart”
+- When an item is added, the pop-up window should automatically be opened. No longer showing an empty cart, but the item I have selected.
+- By default the quantity should be set to 1.
+
+### Updating Shopping Cart / Removing Items from Shopping Cart
+
+- As a logged in or logged out user, I should be able to adjust the quantity of items in the Shopping Cart.
+- I should have a quantity dropdown menu and a “Delete” button on each individual item. The quantity should be from 1-100 and instead of having a ‘0’ it should be replaced with the word “Remove”.
+  - If the quantity is set to “Remove”, the item should be removed from the cart. The cart, and price (if applicable) should be updated.
+
+### Confirming purchase
+
+- As a logged out user with items in the cart, when clicking on the “Go to Checkout” Button, I should be redirected to the login page. The login page should also have a link to the sign-up page for users without an account.
+- After successfully creating/logging in into an account, I should be redirected to `/checkout`. This page consists of my “Order Details”, the place I am ordering from, an image, the address and name, and the total, with taxes included. I should also be able to edit my shopping cart here. Finally, a button “Place my Order” that will “place” my order and be redirected to the `/users/:userId/orders` page. This page will contain similar details to the `/checkout` but without the “Place my Order” button and taking away the ability to edit the order.
+
 # Reviews
 ### * Users should be able to view all reviews on a Product.
 ### * Logged-In Users who purchased a product should be able to create a review for a Product.
 ### * Users should be able to update their reviews for a Product.
 ### * Users should be able to delete their reviews from a Product.
-# Shopping Cart
-### * Users should be able to view all cars added to their cart.
-### * Users should be able to add cars to their shopping cart.
-### * Users should be able to remove cars from their shopping carts.
-### * Users should be able to perform a "transaction" to complete their purchase.
+
 # Favorites (Logged In)
 ### * Users should be able to view all of their favorite cars.
 ### * Users should be able to favorite cars.
