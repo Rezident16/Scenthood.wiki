@@ -111,11 +111,35 @@
 - As a logged out user with items in the cart, when clicking on the “Go to Checkout” Button, I should be redirected to the login page. The login page should also have a link to the sign-up page for users without an account.
 - After successfully creating/logging in into an account, I should be redirected to `/checkout`. This page consists of my “Order Details”, the place I am ordering from, an image, the address and name, and the total, with taxes included. I should also be able to edit my shopping cart here. Finally, a button “Place my Order” that will “place” my order and be redirected to the `/users/:userId/orders` page. This page will contain similar details to the `/checkout` but without the “Place my Order” button and taking away the ability to edit the order.
 
-# Reviews
-### * Users should be able to view all reviews on a Product.
-### * Logged-In Users who purchased a product should be able to create a review for a Product.
-### * Users should be able to update their reviews for a Product.
-### * Users should be able to delete their reviews from a Product.
+
+## Reviews
+
+### Create Reviews
+
+- As a logged in user, I want to be able to post new reviews for a particular item after placing an order.
+  - After the order:
+    -On the order page '/user/:userId' I should be able to see all the items I ordered and leave a review on all of them 1 per item per order
+
+### Viewing Reviews
+
+- As a logged in _or_ logged out user, I want to be able to view reviews on any item.
+  - The item's page `/fragrances/:itemId` will list the reviews for the item under the item's details.
+  - If there are more than 20 reviews, the reviews section should be paginated (future implementation).
+    - OPTIONAL Users should be able to see all of their reviews on their user page `/users/:userId/reviews`
+
+### Updating Reviews
+
+- As a logged in user, I want to be able to update a review I had previously written.
+  - When I am on the `/items/:itemId` page or on `/users/:userId/reviews`:
+    - I can click the "Edit" button to make permanent changes to a review I have posted.
+      - Upon submission I will be redirected to `/fragrances/:itemId` page.
+
+### Deleting Reviews
+
+- As a logged in user, I want to be able to delete a review I had previously written.
+  - When I am on the `/fragrances/:itemId` page:
+    - I can click the "Delete" button to permanently delete the review.
+      - Upon deletion, I will be redirected to the `/fragrances/:itemId` page.
 
 # Favorites (Logged In)
 ### * Users should be able to view all of their favorite cars.
