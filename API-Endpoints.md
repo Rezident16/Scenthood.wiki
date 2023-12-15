@@ -1,11 +1,19 @@
 ## Auth
-| Endpoint                   | Method | Purpose                                                                                           | Response                                                   |
-|----------------------------|--------|---------------------------------------------------------------------------------------------------|------------------------------------------------------------|
-| `/api/auth`                | GET    | Fetches user information upon the initial app load and subsequent refreshes.                     | Returns an object representing the current user if logged in. |
-| `/api/auth/unauthorized`   | POST   | Handles cases where a protected route does not pass validations for the current user.             | Returns an object with an error property, an array with the value 'Unauthorized.' |
-| `/api/auth/signup`         | POST   | Processes the creation of a new user by sending signup form data to the backend.                   | Returns an object representing the current user after successful login if account creation succeeds. |
-| `/api/auth/login`          | POST   | Attempts to log in a user with the provided credentials.                                          | Returns an object representing the current user if validation succeeds. |
-| `/api/auth/logout`         | POST   | Logs out the current user.                                                                        | Returns an object with the message 'User logged Out' if successful. |
+GET /api/auth
+
+* This fetch is sent upon initial app load and on subsequent refreshes. It returns an object representing the current user if the user is logged in.
+POST /api/auth/unauthorized
+
+* This endpoint will be routed to the case that a protected route does not pass validations for the current user. It returns an object with an error property, which is an array with the value 'Unauthorized'
+POST /api/auth/signup
+
+* This fetch sends the form data signup from data to the backend to process the creation of a new user. It returns an object representing the current user, after logging them in, if account creation succeeds.
+POST /api/auth/login
+
+* This fetch attempts to log in to a user with the provided credentials. It returns an object representing the current user if validation succeeds.
+POST /api/auth/logout
+
+This fetch will log out the current user. It returns an object with the message 'User logged Out' if it succeeds.
 
 
 ## Users
