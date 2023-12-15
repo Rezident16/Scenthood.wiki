@@ -1,1 +1,1 @@
-Welcome to the carmazon wiki!
+Welcome to the Scenthood wiki!
