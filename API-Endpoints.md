@@ -2,18 +2,22 @@
 GET /api/auth
 
 * This fetch is sent upon initial app load and on subsequent refreshes. It returns an object representing the current user if the user is logged in.
+
 POST /api/auth/unauthorized
 
-* This endpoint will be routed to the case that a protected route does not pass validations for the current user. It returns an object with an error property, which is an array with the value 'Unauthorized'
+* This endpoint will be routed to the case that a protected route does not pass validations for the current user. It returns an object with an error property, which is an array with the value 'Unauthorized'.
+
 POST /api/auth/signup
 
 * This fetch sends the form data signup from data to the backend to process the creation of a new user. It returns an object representing the current user, after logging them in, if account creation succeeds.
+
 POST /api/auth/login
 
 * This fetch attempts to log in to a user with the provided credentials. It returns an object representing the current user if validation succeeds.
+
 POST /api/auth/logout
 
-This fetch will log out the current user. It returns an object with the message 'User logged Out' if it succeeds.
+* This fetch will log out the current user. It returns an object with the message 'User logged Out' if it succeeds.
 
 
 ## Users
